@@ -5,8 +5,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/9t29zhmwdh-coder/EmissaryKit.git",
       "state" : {
-        "revision" : "85122c2e0f12159e2445d65cfee0b249346a7611",
-        "version" : "1.2.4"
+        "revision" : "1697df170464b3940239982c9ec22c8aeab4773a",
+        "version" : "1.2.7"
       }
     }
   ],
