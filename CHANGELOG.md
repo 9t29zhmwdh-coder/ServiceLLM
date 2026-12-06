@@ -7,6 +7,19 @@ Releases up to and including 1.0.2 were published under the project's previous n
 
 ## [Unreleased]
 
+## [2.1.11] - 2026-12-06
+
+### Changed
+
+Dependency and CI updates merged since v2.1.10, each with green checks:
+
+- chore(ci): bump the actions group with 4 updates (#55)
+- ci(dependabot): monatlich und gruppiert (#56)
+- chore(ci): bump the actions group with 4 updates (#57)
+- chore(deps): bump github.com/9t29zhmwdh-coder/emissarykit (#54)
+
+---
+
 ## [2.1.10] - 2026-10-12
 
 ### Changed
